@@ -1,0 +1,20 @@
+PACT rendered-scene showcase
+
+Source attribution: 3D-FRONT / 3D-FUTURE.
+Prepared for noncommercial scientific research presentation.
+These are rendered image/video derivatives. No original CAD meshes or GLB models are distributed here.
+The living-room and dining-room showcases depict saved layouts after diffusion and before repair, not new final-reviewed results or complete functional certification. Views of the same room are not independent generated layouts.
+Cutaway walls and hidden ceiling lamps are presentation choices; source geometry and inventory are not changed.
+
+3D-FUTURE Data Sets Use License Agreement (March 28, 2020):
+https://terms.aliyun.com/legal-agreement/terms/suit_bu1_ali_cloud/suit_bu1_ali_cloud202004171628_60052.html
+Chinese version:
+https://terms.alicdn.com/legal-agreement/terms/suit_bu1_taobao/suit_bu1_taobao202004171629_62372.html
+Toolbox/source:
+https://github.com/3D-FRONT-FUTURE/3D-FUTURE-ToolBox
+
+Use of these derivatives remains subject to the source dataset license and its restrictions, including scientific research use, attribution, and limits on redistribution and commercial use. The showcase does not grant rights to the underlying dataset.
+
+Additional complex-scene gallery: four distinct recorded DiT layouts before repair. Each layout has 240 pre-rendered viewpoints (48 azimuths at five elevations). Two layouts use updated display materials. See ../vivid-renders/NOTICE.txt for the texture credits. Source records report passing the original boundary, collision, inventory, locks and existing-relation checks; this is not a claim about overall success rate, full accessibility or complete functional validity.
+Furniture assets: 3D-FRONT / 3D-FUTURE; layouts: PACT.
+Furniture positions, dimensions and orientations are preserved. The previews hide ceiling fixtures; walls are shown in cutaway or omitted for visibility. The display materials are chosen for render presentation.

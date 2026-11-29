@@ -1,0 +1,10 @@
+PACT qualitative renders and joint-margin comparison
+
+Furniture assets: 3D-FRONT / 3D-FUTURE. Furniture layouts are from recorded PACT runs. Display materials, floor textures, lighting, and cameras are rendering settings. These are rendered derivatives for noncommercial research presentation; no source meshes are distributed here. See the existing render notice for the original dataset terms.
+
+Floor photographs by render:
+- Six-seat dining, floor_00001 by Rick Johnson: https://www.flickr.com/photos/10815394@N03/5659658038/
+- Living and dining I, floor_00003 by Filter Forge: https://www.flickr.com/photos/filterforge/8508832931/
+- Both bedroom joint-margin views, floor_00007 by Filter Forge: https://www.flickr.com/photos/filterforge/31238918661/
+
+Each floor photograph is licensed under Creative Commons Attribution 2.0 Generic (https://creativecommons.org/licenses/by/2.0/). Tiling, saturation, and tint were adjusted for the renders. That texture license does not change the dataset terms for the furniture assets.
