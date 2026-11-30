@@ -238,7 +238,7 @@
 .pact-paper .experiment-image { display: block; }
 .pact-paper .experiment-image + .experiment-image { margin-top: .55rem; }
 .pact-paper .experiment-image img, .pact-paper .experiment-sem-visual img { display: block; width: 100%; height: auto; }
-.pact-paper .experiment-panel .experiment-sem { max-width: 36rem; margin-inline: auto; }
+.pact-paper .experiment-panel .experiment-sem { max-width: 30rem; margin-inline: auto; }
 .pact-paper .experiment-headers { gap: 0; }
 .pact-paper .experiment-headers .experiment-method { min-height: 0; }
 .pact-paper .experiment-sem-visual { display: block; position: relative; background: white; }
@@ -255,3 +255,8 @@
 .pact-paper .experiment-panel .experiment-sage-original { max-width: 39rem; margin-inline: auto; }
 .pact-paper .experiment-sage-original a { display: block; }
 .pact-paper .experiment-sage-original img { display: block; width: 100%; height: auto; }
+
+/* Automatic qualitative previews */
+.pact-paper #gallery .turntable-actions { display: flex; flex-wrap: wrap; align-items: center; gap: .4rem; }
+.pact-paper #gallery .turntable-actions button[hidden] { display: none; }
+.pact-paper #gallery .turntable-wide { object-fit: cover; }

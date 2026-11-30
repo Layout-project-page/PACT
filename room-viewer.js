@@ -17,8 +17,10 @@
   const zoomLevel = document.getElementById('room-zoom-level');
   const zoomHelp = document.getElementById('room-zoom-help');
   const rooms = {
-    'living-room': {title: 'Living room', directory: '2172_seed0_gpu_views'},
-    'dining-room': {title: 'Dining room', directory: '2291_seed0_gpu_views'},
+    'living-room': {title: 'Living Room I', directory: '2172_seed0_gpu_views'},
+    'living-room-ii': {title: 'Living Room II', directory: 'living-room-ii-views'},
+    'dining-room': {title: 'Dining Room', directory: '2291_seed0_gpu_views'},
+    'bedroom-study': {title: 'Bedroom', directory: 'bedroom-study-views', zoom: true},
     '2244': {title: 'Living & dining I', directory: '2244_seed0_views', zoom: true},
     '2246': {title: 'Living & dining II', directory: '2246_seed0_views', zoom: true},
     '2335': {title: 'Six-seat dining', directory: '2335_seed0_views', zoom: true},
