@@ -260,3 +260,12 @@
 .pact-paper #gallery .turntable-actions { display: flex; flex-wrap: wrap; align-items: center; gap: .4rem; }
 .pact-paper #gallery .turntable-actions button[hidden] { display: none; }
 .pact-paper #gallery .turntable-wide { object-fit: cover; }
+@media (min-width: 701px) and (max-width: 1049px) {
+  .pact-paper #gallery .room-card:last-child:nth-child(odd) { grid-column: 1 / -1; justify-self: center; width: calc((100% - clamp(14px, 2vw, 24px)) / 2); }
+}
+@media (min-width: 1050px) {
+  .pact-paper #gallery .room-showcase-grid { grid-template-columns: repeat(6, minmax(0,1fr)); }
+  .pact-paper #gallery .room-card { grid-column: span 2; }
+  .pact-paper #gallery .room-card:nth-last-child(2):nth-child(3n + 1) { grid-column: 2 / span 2; }
+  .pact-paper #gallery .room-card figcaption { flex-wrap: wrap; gap: .45rem .65rem; }
+}

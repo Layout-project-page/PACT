@@ -21,6 +21,7 @@
     'living-room-ii': {title: 'Living Room II', directory: 'living-room-ii-views'},
     'dining-room': {title: 'Dining Room', directory: '2291_seed0_gpu_views'},
     'bedroom-study': {title: 'Bedroom', directory: 'bedroom-study-views', zoom: true},
+    'living-dining-room': {title: 'Living & Dining Room', directory: 'living-dining-room-r2-views', zoom: true},
     '2244': {title: 'Living & dining I', directory: '2244_seed0_views', zoom: true},
     '2246': {title: 'Living & dining II', directory: '2246_seed0_views', zoom: true},
     '2335': {title: 'Six-seat dining', directory: '2335_seed0_views', zoom: true},
