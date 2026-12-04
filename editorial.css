@@ -269,3 +269,21 @@
   .pact-paper #gallery .room-card:nth-last-child(2):nth-child(3n + 1) { grid-column: 2 / span 2; }
   .pact-paper #gallery .room-card figcaption { flex-wrap: wrap; gap: .45rem .65rem; }
 }
+
+.pact-paper .paper-video {
+  max-width: 1300px;
+  padding-bottom: var(--paper-space);
+  scroll-margin-top: 6rem;
+}
+.pact-paper .paper-video h2 {
+  margin: 0 0 clamp(.9rem, 2vw, 1.4rem);
+  text-align: left;
+}
+.pact-paper .paper-video video {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 9;
+  border-radius: 10px;
+  background: #252942;
+}
